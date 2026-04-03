@@ -146,11 +146,11 @@ const Dashboard = () => {
       data-scroll-container
       className="bg-[#0B0F19] text-white min-h-screen p-4 sm:p-6"
     >
-\      <h1 className="heading text-2xl sm:text-3xl md:text-4xl font-bold mb-8">
+   <h1 className="heading text-2xl sm:text-3xl md:text-4xl font-bold mb-8">
         Dashboard Overview
       </h1>
 
-\      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 mb-12">
+     <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 mb-12">
         <div className="card bg-[#121826] p-5 md:p-6 rounded-2xl shadow-lg hover:scale-[1.02] transition">
           <h3 className="text-gray-400">Total Balance</h3>
           <p className="text-xl md:text-2xl font-semibold mt-2">₹{balance}</p>
@@ -171,7 +171,7 @@ const Dashboard = () => {
         </div>
       </div>
 
-\      <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
+    <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
         <div className="chart bg-[#121826] p-4 md:p-6 rounded-2xl shadow-lg">
           <h2 className="mb-4 text-lg font-semibold">Balance Trend</h2>
 
@@ -185,7 +185,7 @@ const Dashboard = () => {
             Spending Breakdown
           </h2>
 
-\          <div className="h-62.5 sm:h-75 md:h-87.5">
+        <div className="h-62.5 sm:h-75 md:h-87.5">
             <Pie data={pieData} options={chartOptions} />
           </div>
         </div>
